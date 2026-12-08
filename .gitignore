@@ -1,0 +1,15 @@
+/vendor/
+/.idea/
+/.vscode/
+
+Thumbs.db
+.DS_Store
+
+.env
+.env.local
+/config/local.php
+
+/sql/01-instalacion-local.sql
+/sql/02-restaurar-local.sql
+
+*.log
