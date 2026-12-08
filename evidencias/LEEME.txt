@@ -1,0 +1,13 @@
+Guardar aquí capturas reales.
+
+Sugerencias:
+01_login_ejecutivo.png
+02_permisos_ejecutivo.png
+03_tiraje_24_rechazado.png
+04_cot024_versiones.png
+05_cliente_ajeno_403.png
+06_version1_rechazada.png
+07_version2_aceptada.png
+08_segunda_aceptacion_rechazada.png
+09_pruebas_permisos.png
+10_pruebas_reglas.png
